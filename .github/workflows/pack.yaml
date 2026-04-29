@@ -50,7 +50,7 @@ jobs:
 
       - name: Get certificate
         id: cert_file
-        uses: timheuer/base64-to-file@v1
+        uses: timheuer/base64-to-file@v2
         with:
           fileName: "certfile.pfx"
           encodedString: ${{ secrets.SIGNING_CERT }}
